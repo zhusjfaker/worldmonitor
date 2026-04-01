@@ -839,6 +839,8 @@ export default defineConfig(({ mode }) => {
     server: {
       port: 3000,
       open: !isE2E,
+      host: true,
+      allowedHosts: true,
       hmr: isE2E ? false : undefined,
       watch: {
         ignored: [
